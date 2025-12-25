@@ -1,0 +1,2102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://www.bonkerscorner.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://www.bonkerscorner.com/collections/mens-new-arrivals.atom"/>
+  <title>BonkersCorner</title>
+  <updated>2025-12-24T19:31:52+05:30</updated>
+  <author>
+    <name>BonkersCorner</name>
+  </author>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14983623147884</id>
+    <published>2025-12-24T19:31:52+05:30</published>
+    <updated>2025-12-24T19:31:52+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/navy-blue-leather-jacket"/>
+    <title>Navy Blue Leather Jacket</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/Navy_Blue_Leather_Jacke5.jpg?v=1766579194"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            2999.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>PRODUCT DETAILS<br><br><strong>Composition:</strong> <span data-sheets-root="1"><span>100% Polyester</span></span><br><strong>GSM: </strong>250<br><strong>Color:</strong> Navy Blue<br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble Dry Low.<br>Warm Iron if Needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br><strong>Estimated order processing time:</strong> 48hours.<br><br>PRODUCT DESCRIPTION</p>
+<p><strong>Size and Fit:</strong><br><span>The model (Height 5’11″) is wearing size L</span><br><span>Chest - 30 inches</span><br><span>Waist - 40 inches</span><br><strong>Sleeve length:</strong> Full sleeves<br><br><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs. <span data-sheets-root="1">3499</span>/- incl. of all taxes.</li>
+</ul>
+<p><span data-sheets-root="1">Upgrade your wardrobe with the Navy Blue Leather Jacket, designed for men who value bold style, comfort, and versatile outerwear. Crafted from 100% polyester, this jacket offers a soft, durable finish that feels comfortable while maintaining its structure. The 250 GSM fabric provides a premium weight, giving the jacket a sleek, refined appearance suitable for year-round wear. Finished in a deep navy blue, it delivers a modern, sophisticated look that pairs effortlessly with jeans, chinos, or casual trousers. Featuring a classic leather-inspired design, zip closure, and structured fit, this jacket creates a streamlined silhouette that balances rugged style with contemporary streetwear aesthetics. Ideal for casual outings, weekend adventures, or evening wear, it combines practicality with urban fashion. Minimal, versatile, and stylish, the Navy Blue Leather Jacket is a must-have staple for men seeking confidence-driven outerwear.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jacket</s:tag>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>Shades Of Winter</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983623147884</id>
+      <title>XS</title>
+      <s:price currency="INR">2999.00</s:price>
+      <s:sku>8904488571064</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983623147884</id>
+      <title>S</title>
+      <s:price currency="INR">2999.00</s:price>
+      <s:sku>8904488571071</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983623147884</id>
+      <title>M</title>
+      <s:price currency="INR">2999.00</s:price>
+      <s:sku>8904488571088</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983623147884</id>
+      <title>L</title>
+      <s:price currency="INR">2999.00</s:price>
+      <s:sku>8904488571095</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983623147884</id>
+      <title>XL</title>
+      <s:price currency="INR">2999.00</s:price>
+      <s:sku>8904488571101</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983623147884</id>
+      <title>XXL</title>
+      <s:price currency="INR">2999.00</s:price>
+      <s:sku>8904488571118</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14982764298604</id>
+    <published>2025-12-24T19:27:00+05:30</published>
+    <updated>2025-12-24T19:27:00+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/drift-yellow-sweatshirt"/>
+    <title>Drift Yellow Sweatshirt</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/DriftYellowSweatshirt8_11523a25-cb0b-40e3-becb-e426463be640.jpg?v=1766569648"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1999.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Notice: This product is on pre-order and will be shipped after 30th Dec 2025</strong></p>
+<p>PRODUCT DETAILS<br><br><strong>Composition: </strong><span data-sheets-root="1">60% Cotton 40% Polyester</span><br><strong>GSM:</strong> 340<br><strong>Color: </strong>Yellow<br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble Dry Low.<br>Warm Iron If Needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br><strong>Estimated order processing time:</strong> 48 hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 5’11″) is wearing size L</span><br><span>Chest - 40 inches</span><br><span>Waist - 30 inches</span><br><strong>Sleeve length:</strong> Full sleeves<br><strong>Fit:</strong> Oversized full sleeve sweatshirt<br><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.<span data-sheets-root="1">2499</span>/- incl. of all taxes.</li>
+</ul>
+<p><span data-sheets-root="1">The Drift Yellow Sweatshirt for men combines everyday comfort with a bold, standout look. Made from a high-quality blend of 60% cotton and 40% polyester, this sweatshirt delivers a soft feel while maintaining durability and shape retention. Featuring a 340 GSM fabric weight, it offers balanced warmth and structure without feeling heavy, making it suitable for daily wear. The striking yellow color adds a vibrant edge to casual styling and pairs well with joggers, denim, or relaxed trousers. Designed with a comfortable relaxed fit, this sweatshirt is ideal for lounging, travel, or casual outings. The fabric ensures long-lasting performance while staying soft and breathable. Practical, stylish, and easy to wear, this men’s sweatshirt is an essential addition to any comfort-focused wardrobe.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>preorder</s:tag>
+    <s:tag>Shades Of Winter</s:tag>
+    <s:tag>Sweatshirt</s:tag>
+    <s:tag>Sweatshirts &amp; Hoodies</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982764298604</id>
+      <title>XS</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583500</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982764298604</id>
+      <title>S</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583517</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982764298604</id>
+      <title>M</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583524</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982764298604</id>
+      <title>L</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583531</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982764298604</id>
+      <title>XL</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583548</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982764298604</id>
+      <title>XXL</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583555</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14982763938156</id>
+    <published>2025-12-24T19:26:50+05:30</published>
+    <updated>2025-12-24T19:26:50+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/hustle-red-sweatshirt"/>
+    <title>Hustle Red Sweatshirt</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/Hustle_Red_Sweatshirt10.jpg?v=1766571583"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1999.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Notice: This product is on pre-order and will be shipped after 30th Dec 2025</strong></p>
+<p>PRODUCT DETAILS<br><br><strong>Composition: </strong><span data-sheets-root="1">60% Cotton 40% Polyester</span><br><strong>GSM:</strong> 340<br><strong>Color: </strong>Red<br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble Dry Low.<br>Warm Iron If Needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br><strong>Estimated order processing time:</strong> 48 hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 5’11″) is wearing size L</span><br><span>Chest - 40 inches</span><br><span>Waist - 30 inches</span><br><strong>Sleeve length:</strong> Full sleeves<br><strong>Neckline:</strong> High-neck<br><strong>Fit:</strong> Oversized full sleeve sweatshirt<br><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.<span data-sheets-root="1">2499</span>/- incl. of all taxes.</li>
+</ul>
+<p><span data-sheets-root="1">The Hustle Red Sweatshirt for men is built for everyday comfort with a bold, energetic look. Made from a high-quality blend of 60% cotton and 40% polyester, this sweatshirt delivers a soft feel while maintaining durability and shape retention. With a 340 GSM fabric weight, it offers balanced warmth and structure without feeling heavy, making it suitable for daily wear. The striking red color adds a strong style statement and pairs well with joggers, denim, or casual trousers. Designed with a comfortable relaxed fit, this sweatshirt is ideal for lounging, travel, or casual outings. The fabric ensures long-lasting performance while staying soft and breathable. Practical, stylish, and easy to style, this men’s sweatshirt is a dependable addition to any comfort-focused wardrobe.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>preorder</s:tag>
+    <s:tag>Shades Of Winter</s:tag>
+    <s:tag>Sweatshirt</s:tag>
+    <s:tag>Sweatshirts &amp; Hoodies</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982763938156</id>
+      <title>XS</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583449</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982763938156</id>
+      <title>S</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583456</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982763938156</id>
+      <title>M</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583463</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982763938156</id>
+      <title>L</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583470</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982763938156</id>
+      <title>XL</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583487</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982763938156</id>
+      <title>XXL</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583494</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14982768623980</id>
+    <published>2025-12-24T19:26:16+05:30</published>
+    <updated>2025-12-24T19:26:16+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/white-contour-zip-hoodie"/>
+    <title>White Contour Zip Hoodie</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/WhiteContourZipHoodie12.jpg?v=1766581127"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1999.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Notice: This product is on pre-order and will be shipped after 27th Dec 2025</strong></p>
+<p>PRODUCT DETAILS<br><br><strong>Composition: </strong><span data-sheets-root="1">60% Cotton 40% Polyester</span><br><strong>Color: </strong>White<br><strong>GSM:</strong> <span data-sheets-root="1">380</span><br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble Dry Low.<br>Warm Iron if Needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br><strong>Estimated order processing time:</strong> 48hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 5’11″) is wearing size L</span><br><span>Chest - 40 inches</span><br><span>Waist - 30 inches</span><br><br><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.<span data-sheets-root="1">2499</span>/- incl. of all taxes.</li>
+</ul>
+<p><span data-sheets-root="1">The White Contour Zip Hoodie for men combines style, comfort, and everyday practicality. Made from a premium blend of 60% cotton and 40% polyester, this hoodie delivers a soft, breathable feel with excellent durability and shape retention. Featuring a 380 GSM fabric weight, it provides lightweight warmth and structure, making it suitable for layering over tees, sweatshirts, or casual wear. The crisp white color adds a clean, versatile touch to any outfit and pairs effortlessly with joggers, denim, or casual trousers. Designed with a relaxed fit and a functional zip-front closure, it ensures adjustable comfort and easy layering. Perfect for lounging, travel, or casual outings, this hoodie offers all-day comfort while maintaining a contemporary style. Durable, stylish, and practical, the White Contour Zip Hoodie is an essential piece in any men’s casual wardrobe.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Hoodie</s:tag>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>preorder</s:tag>
+    <s:tag>Shades Of Winter</s:tag>
+    <s:tag>Sweatshirts &amp; Hoodies</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982768623980</id>
+      <title>XS</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583746</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982768623980</id>
+      <title>S</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583753</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982768623980</id>
+      <title>M</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583760</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982768623980</id>
+      <title>L</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583777</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982768623980</id>
+      <title>XL</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583784</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982768623980</id>
+      <title>XXL</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583791</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14982766199148</id>
+    <published>2025-12-24T19:26:03+05:30</published>
+    <updated>2025-12-24T19:26:03+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/black-contour-zip-hoodie"/>
+    <title>Black Contour Zip Hoodie</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/Black_Contour_Zip_Hoodie6.jpg?v=1766557025"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1999.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Notice: This product is on pre-order and will be shipped after 27th Dec 2025</strong></p>
+<p>PRODUCT DETAILS<br><br><strong>Composition: </strong><span data-sheets-root="1">60% Cotton 40% Polyester</span><br><strong>Color: </strong>Black<br><strong>GSM:</strong> <span data-sheets-root="1">380</span><br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble Dry Low.<br>Warm Iron if Needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br><strong>Estimated order processing time:</strong> 48hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 6’0″) is wearing size L</span><br><span>Chest - 40 inches</span><br><span>Waist - 30 inches</span><br><br><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.<span data-sheets-root="1">2499</span>/- incl. of all taxes.</li>
+</ul>
+<p><span data-sheets-root="1">The Black Contour Zip Hoodie for men combines comfort, style, and practical everyday wear. Made from a premium blend of 60% cotton and 40% polyester, this hoodie delivers a soft touch while maintaining durability and shape retention. With a 380 GSM fabric weight, it offers balanced warmth and structure, making it suitable for layering over tees, sweatshirts, or casual wear. The timeless black color ensures effortless pairing with joggers, denim, or casual trousers. Designed with a relaxed fit and a functional zip-front closure, it allows adjustable comfort and easy layering. Perfect for lounging, travel, or casual outings, this hoodie provides all-day comfort while maintaining a clean, contemporary style. Durable, versatile, and stylish, the Black Contour Zip Hoodie is an essential addition to any men’s comfort-focused wardrobe.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Hoodie</s:tag>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>preorder</s:tag>
+    <s:tag>Shades Of Winter</s:tag>
+    <s:tag>Sweatshirts &amp; Hoodies</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982766199148</id>
+      <title>XS</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583685</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982766199148</id>
+      <title>S</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583692</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982766199148</id>
+      <title>M</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583708</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982766199148</id>
+      <title>L</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583715</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982766199148</id>
+      <title>XL</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583722</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982766199148</id>
+      <title>XXL</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583739</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14982764691820</id>
+    <published>2025-12-24T19:25:50+05:30</published>
+    <updated>2025-12-24T19:25:50+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/black-half-zip-sweatshirt"/>
+    <title>Black Half-Zip Sweatshirt</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/BlackHalf-ZipSweatshirt10.jpg?v=1766557648"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1499.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>PRODUCT DETAILS<br><br><strong>Composition: </strong><span data-sheets-root="1">60% Cotton 40% Polyester</span><br><strong>GSM:</strong> 340<br><strong>Color: </strong><span data-sheets-root="1">Black</span><br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble Dry Low.<br>Warm Iron If Needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br><strong>Estimated order processing time:</strong> 48 hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 5’11″) is wearing size L</span><br><span>Chest - 40 inches</span><br><span>Waist - 30 inches</span><br><strong>Sleeve length:</strong> Full sleeves<br><strong>Neckline:</strong> High-neck<br><strong>Fit:</strong> Oversized full sleeve sweatshirt<br><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.<span data-sheets-root="1">1699</span>/- incl. of all taxes.</li>
+</ul>
+<p><span data-sheets-root="1">The Black Half-Zip Sweatshirt for men combines comfort, style, and everyday functionality in one versatile piece. Made from a premium blend of 60% cotton and 40% polyester, it delivers a soft, breathable feel while maintaining durability and shape retention. With a 340 GSM fabric weight, this sweatshirt offers balanced warmth and structure without feeling heavy, making it ideal for daily wear or layering over tees and hoodies. Finished in a classic black color, it pairs effortlessly with joggers, denim, or casual trousers. Designed with a relaxed fit and a functional half-zip closure, this sweatshirt allows easy wear and adjustable comfort. Whether used for lounging, travel, or casual outings, it ensures all-day comfort. Durable, stylish, and practical, the Black Half-Zip Sweatshirt is a reliable wardrobe essential for men seeking versatile, comfort-focused fashion.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>Shades Of Winter</s:tag>
+    <s:tag>Sweatshirt</s:tag>
+    <s:tag>Sweatshirts &amp; Hoodies</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982764691820</id>
+      <title>XS</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488583920</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982764691820</id>
+      <title>S</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488583937</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982764691820</id>
+      <title>M</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488583944</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982764691820</id>
+      <title>L</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488583951</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982764691820</id>
+      <title>XL</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488583968</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982764691820</id>
+      <title>XXL</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488583975</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14982771278188</id>
+    <published>2025-12-24T19:25:08+05:30</published>
+    <updated>2025-12-24T19:25:08+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/navy-blue-athletic-v-neck-sweatshirt"/>
+    <title>Navy Blue Athletic V-Neck Sweatshirt</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/NavyBlueAthleticV-NeckSweatshirt8_6fc3f513-2a25-4361-8c4e-6ad751ecce85.jpg?v=1766572456"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1499.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Notice: This product is on pre-order and will be shipped after 29th Dec 2025</strong></p>
+<p>PRODUCT DETAILS<br><br><strong>Composition: </strong><span data-sheets-root="1">60% Cotton 40% Polyester</span><br><strong>GSM:</strong> <span data-sheets-root="1">340</span><br><strong>Color: </strong>Navy Blue<br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble Dry Low.<br>Warm Iron If Needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br><strong>Estimated order processing time:</strong> 48 hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 5’11″) is wearing size L</span><br><span>Chest - 40 inches</span><br><span>Waist - 30 inches</span><br><strong>Sleeve length:</strong> Full sleeves<br><strong>Neckline:</strong> V-neck<br><strong>Fit:</strong> Oversized full sleeve sweatshirt<br><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.<span data-sheets-root="1">1699</span>/- incl. of all taxes.</li>
+</ul>
+<p><span data-sheets-root="1">The Navy Blue Athletic V-Neck Sweatshirt for men blends style, comfort, and functionality in a versatile casual piece. Made from a high-quality 60% cotton and 40% polyester blend, this sweatshirt provides a soft, breathable feel while ensuring durability and long-lasting shape retention. With a 340 GSM fabric weight, it delivers lightweight warmth and structure, making it ideal for layering or wearing alone. The classic navy blue color pairs effortlessly with joggers, denim, or casual trousers for a clean, versatile look. Designed with a relaxed fit and a classic V-neckline, it combines comfort with a sporty, athletic-inspired aesthetic. Perfect for lounging, workouts, travel, or casual outings, this sweatshirt provides all-day comfort while maintaining a contemporary style. Durable, practical, and stylish, the Navy Blue Athletic V-Neck Sweatshirt is an essential addition to any men’s casual wardrobe.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>preorder</s:tag>
+    <s:tag>Shades Of Winter</s:tag>
+    <s:tag>Sweatshirt</s:tag>
+    <s:tag>Sweatshirts &amp; Hoodies</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982771278188</id>
+      <title>XS</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488584408</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982771278188</id>
+      <title>S</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488584415</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982771278188</id>
+      <title>M</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488584422</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982771278188</id>
+      <title>L</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488584439</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982771278188</id>
+      <title>XL</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488584446</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982771278188</id>
+      <title>XXL</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488584453</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14982770983276</id>
+    <published>2025-12-24T19:24:57+05:30</published>
+    <updated>2025-12-24T19:24:57+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/black-athletic-v-neck-sweatshirt"/>
+    <title>Black Athletic V-Neck Sweatshirt</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/BlackAthleticV-NeckSweatshirt8.jpg?v=1766555713"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1499.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Notice: This product is on pre-order and will be shipped after 29th Dec 2025</strong></p>
+<p>PRODUCT DETAILS<br><br><strong>Composition: </strong><span data-sheets-root="1">60% Cotton 40% Polyester</span><br><strong>GSM:</strong> <span data-sheets-root="1">340</span><br><strong>Color: </strong>Black<br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble Dry Low.<br>Warm Iron If Needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br><strong>Estimated order processing time:</strong> 48 hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 5’11″) is wearing size L</span><br><span>Chest - 40 inches</span><br><span>Waist - 30 inches</span><br><strong>Sleeve length:</strong> Full sleeves<br><strong>Neckline:</strong> V-neck<br><strong>Fit:</strong> Oversized full sleeve sweatshirt<br><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.<span data-sheets-root="1">1699</span>/- incl. of all taxes.</li>
+</ul>
+<p><span data-sheets-root="1">The Black Athletic V-Neck Sweatshirt for men blends comfort, style, and functional everyday wear in one versatile piece. Made from a high-quality 60% cotton and 40% polyester blend, this sweatshirt provides a soft, breathable feel while ensuring durability and long-lasting shape retention. With a 340 GSM fabric weight, it offers lightweight warmth and structure, making it perfect for layering or wearing alone. The classic black color allows effortless pairing with joggers, denim, or casual trousers. Designed with a relaxed fit and a classic V-neckline, it delivers comfort while maintaining a sporty, athletic-inspired look. Ideal for lounging, workouts, travel, or casual outings, this sweatshirt ensures all-day comfort while keeping a clean, contemporary style. Durable, practical, and versatile, the Black Athletic V-Neck Sweatshirt is an essential addition to any men’s casual wardrobe.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>preorder</s:tag>
+    <s:tag>Shades Of Winter</s:tag>
+    <s:tag>Sweatshirt</s:tag>
+    <s:tag>Sweatshirts &amp; Hoodies</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982770983276</id>
+      <title>XS</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488584347</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982770983276</id>
+      <title>S</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488584354</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982770983276</id>
+      <title>M</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488584361</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982770983276</id>
+      <title>L</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488584378</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982770983276</id>
+      <title>XL</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488584385</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982770983276</id>
+      <title>XXL</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488584392</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14982731301228</id>
+    <published>2025-12-24T19:24:47+05:30</published>
+    <updated>2025-12-24T19:24:47+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/navy-blue-spectrum-pullover"/>
+    <title>Navy Blue Spectrum Pullover</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/NavyBlueSpectrumPullover9_2093d9bf-7f68-4716-8541-f81fe06e897c.jpg?v=1766579361"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1499.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Notice: This product is on pre-order and will be shipped after 29th Dec 2025</strong></p>
+<p>PRODUCT DETAILS<br><br><strong>Composition:</strong> <span data-sheets-root="1">60% Cotton 40% Polyester</span><br><strong>GSM:</strong> <span data-sheets-root="1">380</span><br><strong>Color: </strong>Navy Blue<br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble Dry Low.<br>Warm Iron If Needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br><strong>Estimated order processing time:</strong> 48 hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br>The model (Height 6’11″) is wearing size L<br>Chest - 40 inches<br>Waist - 30 inches<br><strong>Sleeve length:</strong> Full sleeves<br><strong>Neckline:</strong> High-neck</p>
+<p><br><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.<span data-sheets-root="1">1699</span>/- incl. of all taxes.</li>
+</ul>
+<p><span data-sheets-root="1">Stay stylish, cozy, and comfortable with the Navy Blue Spectrum Pullover Sweatshirt, designed for men who value casual fashion with versatility. Crafted from a premium blend of 60% cotton and 40% polyester, this sweatshirt is soft, breathable, and durable, providing comfort and long-lasting wear. With a GSM of 380, the fabric is mid-weight, offering warmth while maintaining its shape for a polished, effortless look. The classic navy blue shade makes it easy to pair with jeans, joggers, or casual trousers for a laid-back yet refined outfit suitable for a variety of occasions. Featuring a pullover design with ribbed cuffs and hem, it ensures a comfortable fit and retains its structure over time. Ideal for lounging, running errands, or casual outings, the Navy Blue Spectrum Pullover Sweatshirt combines durability, comfort, and timeless style, making it a versatile wardrobe staple for men who want a cozy yet stylish everyday layer.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>preorder</s:tag>
+    <s:tag>Shades Of Winter</s:tag>
+    <s:tag>Sweatshirt</s:tag>
+    <s:tag>Sweatshirts &amp; Hoodies</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982731301228</id>
+      <title>XS</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488585542</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982731301228</id>
+      <title>S</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488585559</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982731301228</id>
+      <title>M</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488585566</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982731301228</id>
+      <title>L</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488585573</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982731301228</id>
+      <title>XL</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488585580</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982731301228</id>
+      <title>XXL</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488585597</s:sku>
+      <s:grams>400</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14982763118956</id>
+    <published>2025-12-24T19:21:11+05:30</published>
+    <updated>2025-12-24T19:21:11+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/dark-melange-classic-zip-hoodie"/>
+    <title>Dark Melange Classic Zip Hoodie</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/DarkMelangeClassicZipHoodie10.jpg?v=1766568192"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1999.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Notice: This product is on pre-order and will be shipped after 29th Dec 2025</strong></p>
+<p>PRODUCT DETAILS<br><br><strong>Composition: </strong><span data-sheets-root="1">60% Cotton 40% Polyester</span><br><strong>Color: </strong><span data-sheets-root="1">Dark Melange</span><br><strong>GSM:</strong> <span data-sheets-root="1">380</span><br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble Dry Low.<br>Warm Iron if Needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br><strong>Estimated order processing time:</strong> 48hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 6’0″) is wearing size L</span><br><span>Chest - 40 inches</span><br><span>Waist - 30 inches</span><br><br><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.<span data-sheets-root="1">2499</span>/- incl. of all taxes.</li>
+</ul>
+<p><span data-sheets-root="1">The Dark Melange Classic Zip Hoodie for men is designed to offer everyday comfort with a clean, versatile look. Crafted from a high-quality blend of 60% cotton and 40% polyester, this hoodie delivers a soft feel while ensuring durability and shape retention. The 380 GSM fabric weight provides warmth and structure without feeling bulky, making it suitable for daily wear in cooler conditions. Finished in a classic dark melange shade, it pairs effortlessly with joggers, denim, or casual trousers. Designed with a comfortable relaxed fit and a functional zip-front closure, this hoodie is ideal for lounging, travel, or casual outings. The fabric maintains its softness and structure over time, ensuring long-lasting comfort. Simple, functional, and easy to style, this men’s zip hoodie is an essential layering piece for modern wardrobes.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Hoodie</s:tag>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>preorder</s:tag>
+    <s:tag>Shades Of Winter</s:tag>
+    <s:tag>Sweatshirts &amp; Hoodies</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982763118956</id>
+      <title>XS</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583388</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982763118956</id>
+      <title>S</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583395</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982763118956</id>
+      <title>M</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583401</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982763118956</id>
+      <title>L</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583418</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982763118956</id>
+      <title>XL</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583425</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982763118956</id>
+      <title>XXL</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583432</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14982762758508</id>
+    <published>2025-12-24T19:21:10+05:30</published>
+    <updated>2025-12-24T19:21:10+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/grey-melange-classic-zip-hoodie"/>
+    <title>Grey Melange Classic Zip Hoodie</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/GreyMelangeClassicZipHoodie10_e456ee18-423c-4ad7-a41c-046740c5be65.jpg?v=1766570697"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1999.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Notice: This product is on pre-order and will be shipped after 28th Dec 2025</strong></p>
+<p>PRODUCT DETAILS<br><br><strong>Composition: </strong><span data-sheets-root="1">60% Cotton 40% Polyester</span><br><strong>Color: </strong><span data-sheets-root="1">Grey Melange</span><br><strong>GSM:</strong> <span data-sheets-root="1">380</span><br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble Dry Low.<br>Warm Iron if Needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br><strong>Estimated order processing time:</strong> 48hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 5’11″) is wearing size L</span><br><span>Chest - 40 inches</span><br><span>Waist - 30 inches</span><br><br><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.<span data-sheets-root="1">2499</span>/- incl. of all taxes.</li>
+</ul>
+<p><span data-sheets-root="1">The Grey Melange Classic Zip Hoodie for men is built for comfort, versatility, and everyday wear. Made from a high-quality blend of 60% cotton and 40% polyester, this hoodie delivers a soft touch while ensuring durability and shape retention. Featuring a 380 GSM fabric weight, it provides warmth and structure without feeling heavy, making it suitable for all-day use in cooler conditions. The classic grey melange color allows effortless styling with joggers, denim, or casual trousers. Designed with a comfortable relaxed fit and a functional zip-front closure, this hoodie is ideal for lounging, travel, or casual outings. The fabric maintains its softness and structure over time, ensuring long-lasting comfort. Clean, functional, and easy to style, this men’s zip hoodie is an essential layering piece for modern wardrobes.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Hoodie</s:tag>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>preorder</s:tag>
+    <s:tag>Shades Of Winter</s:tag>
+    <s:tag>Sweatshirts &amp; Hoodies</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982762758508</id>
+      <title>XS</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583326</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982762758508</id>
+      <title>S</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583333</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982762758508</id>
+      <title>M</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583340</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982762758508</id>
+      <title>L</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583357</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982762758508</id>
+      <title>XL</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583364</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982762758508</id>
+      <title>XXL</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583371</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14982738411884</id>
+    <published>2025-12-24T19:18:59+05:30</published>
+    <updated>2025-12-24T19:18:59+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/black-classic-zip-hoodie"/>
+    <title>Black Classic Zip Hoodie</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/BlackClassicZipHoodie_11.jpg?v=1766556447"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1999.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Notice: This product is on pre-order and will be shipped after 28th Dec 2025</strong></p>
+<p>PRODUCT DETAILS<br><br><strong>Composition: </strong><span data-sheets-root="1">60% Cotton 40% Polyester</span><br><strong>Color: </strong>Black<br><strong>GSM:</strong> <span data-sheets-root="1">380</span><br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble Dry Low.<br>Warm Iron if Needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br><strong>Estimated order processing time:</strong> 48hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 5’11″) is wearing size L</span><br><span>Chest - 40 inches</span><br><span>Waist - 30 inches</span><br><br><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.<span data-sheets-root="1">2499</span>/- incl. of all taxes.</li>
+</ul>
+<p><span data-sheets-root="1">The Black Classic Zip Hoodie for men is crafted to deliver everyday comfort with clean, versatile styling. Constructed from a premium blend of 60% cotton and 40% polyester, this hoodie provides a soft feel while maintaining durability and shape retention. With a 380 GSM fabric weight, it offers warmth and structure without feeling heavy, making it suitable for daily wear in cooler weather. The classic black color ensures effortless pairing with joggers, denim, or casual trousers. Designed with a comfortable relaxed fit and a functional zip-front closure, this hoodie is ideal for lounging, travel, or casual outings. The fabric maintains softness and structure over time, ensuring long-lasting comfort. Simple, functional, and stylish, this men’s zip hoodie is an essential layering piece for modern, comfort-focused wardrobes.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Hoodie</s:tag>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>preorder</s:tag>
+    <s:tag>Shades Of Winter</s:tag>
+    <s:tag>Sweatshirts &amp; Hoodies</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982738411884</id>
+      <title>XS</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583265</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982738411884</id>
+      <title>S</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583272</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982738411884</id>
+      <title>M</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583289</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982738411884</id>
+      <title>L</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583296</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982738411884</id>
+      <title>XL</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583302</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14982738411884</id>
+      <title>XXL</title>
+      <s:price currency="INR">1999.00</s:price>
+      <s:sku>8904488583319</s:sku>
+      <s:grams>900</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14983632159084</id>
+    <published>2025-12-24T19:12:27+05:30</published>
+    <updated>2025-12-24T19:12:27+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/track-racer-jacket"/>
+    <title>Track Racer Jacket</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/TrackRacerJacket6_810c3908-a9f5-4602-bdc3-cb344b63f2ed.jpg?v=1766580916"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            2499.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>PRODUCT DETAILS<br><br><strong>Composition:</strong> <span data-sheets-root="1"><span>100% Polyester</span></span><br><strong>GSM: </strong><span data-sheets-root="1">160</span><br><strong>Color:</strong> <span data-sheets-root="1">White</span><br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble Dry Low.<br>Warm Iron if Needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br><strong>Estimated order processing time:</strong> 48hours.<br><br>PRODUCT DESCRIPTION</p>
+<p><strong>Size and Fit:</strong><br><span>The model (Height 5’11″) is wearing size S</span><br><span>Chest - 30 inches</span><br><span>Waist - 40 inches</span><br><strong>Sleeve length:</strong> Full sleeves<br><br><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs. <span data-sheets-root="1">2999</span>/- incl. of all taxes.</li>
+</ul>
+<p><span data-sheets-root="1">pgrade your sporty and casual wardrobe with the Track Racer Jacket, designed for men who value style, comfort, and performance. Crafted from 100% polyester, this jacket offers lightweight durability, breathable comfort, and easy maintenance for daily wear. The 160 GSM fabric provides a balanced structure, making it ideal for layering over t-shirts or hoodies without feeling bulky. Finished in crisp white, it delivers a clean, modern aesthetic that pairs effortlessly with jeans, joggers, or casual trousers. Featuring a racer-inspired design, zip closure, and fitted cuffs, the jacket creates a streamlined silhouette that balances sportiness with contemporary streetwear appeal. Perfect for casual outings, weekend adventures, or active days, it offers both functionality and style. Minimal, versatile, and sleek, the Track Racer Jacket is a wardrobe essential for men seeking confident, performance-driven outerwear with everyday versatility.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jacket</s:tag>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>Shades Of Winter</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983632159084</id>
+      <title>XS</title>
+      <s:price currency="INR">2499.00</s:price>
+      <s:sku>8904488565896</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983632159084</id>
+      <title>S</title>
+      <s:price currency="INR">2499.00</s:price>
+      <s:sku>8904488565902</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983632159084</id>
+      <title>M</title>
+      <s:price currency="INR">2499.00</s:price>
+      <s:sku>8904488565919</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983632159084</id>
+      <title>L</title>
+      <s:price currency="INR">2499.00</s:price>
+      <s:sku>8904488565926</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983632159084</id>
+      <title>XL</title>
+      <s:price currency="INR">2499.00</s:price>
+      <s:sku>8904488565933</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983632159084</id>
+      <title>XXL</title>
+      <s:price currency="INR">2499.00</s:price>
+      <s:sku>8904488565940</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14983642448236</id>
+    <published>2025-12-24T19:11:34+05:30</published>
+    <updated>2025-12-24T19:11:34+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/black-pegasus-jacket"/>
+    <title>Black Pegasus Jacket</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/BlackPegasusJacket7.jpg?v=1766561363"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            2499.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>PRODUCT DETAILS<br><br><strong>Composition:</strong> <span data-sheets-root="1"><span>100% Cotton</span></span><br><strong>GSM: </strong><span data-sheets-root="1">288</span><br><strong>Color:</strong> Black<br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble Dry Low.<br>Warm Iron if Needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br><strong>Estimated order processing time:</strong> 48hours.<br><br>PRODUCT DESCRIPTION</p>
+<p><strong>Size and Fit:</strong><br><span>The model (Height 5’11″) is wearing size L</span><br><span>Chest - 30 inches</span><br><span>Waist - 40 inches</span><br><strong>Sleeve length:</strong> Full sleeves<br><br><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs. <span data-sheets-root="1">2999</span>/- incl. of all taxes.</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jacket</s:tag>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>Shades Of Winter</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983642448236</id>
+      <title>XS</title>
+      <s:price currency="INR">2499.00</s:price>
+      <s:sku>8904488566015</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983642448236</id>
+      <title>S</title>
+      <s:price currency="INR">2499.00</s:price>
+      <s:sku>8904488566022</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983642448236</id>
+      <title>M</title>
+      <s:price currency="INR">2499.00</s:price>
+      <s:sku>8904488566039</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983642448236</id>
+      <title>L</title>
+      <s:price currency="INR">2499.00</s:price>
+      <s:sku>8904488566046</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983642448236</id>
+      <title>XL</title>
+      <s:price currency="INR">2499.00</s:price>
+      <s:sku>8904488566053</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983642448236</id>
+      <title>XXL</title>
+      <s:price currency="INR">2499.00</s:price>
+      <s:sku>8904488566060</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14983616823660</id>
+    <published>2025-12-24T19:09:36+05:30</published>
+    <updated>2025-12-24T19:09:36+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/disney-letterman-varsity-jacket"/>
+    <title>Disney letterman Varsity Jacket</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/DisneylettermanVarsityJacket5_8d3a2513-33ab-4f0d-9be5-c2f47bb1ac54.jpg?v=1766569066"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            3299.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>PRODUCT DETAILS<br><br><strong>Composition:</strong> <span data-sheets-root="1"><span>100% Polyester</span></span><br><strong>GSM: </strong>250<br><strong>Color:</strong> <span data-sheets-root="1">Black</span><br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble Dry Low.<br>Warm Iron if Needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br><strong>Estimated order processing time:</strong> 48hours.<br><br>PRODUCT DESCRIPTION</p>
+<p><strong>Size and Fit:</strong><br><span>The model (Height 5’11″) is wearing size L</span><br><span>Chest - 30 inches</span><br><span>Waist - 40 inches</span><br><strong>Sleeve length:</strong> Full sleeves<br><br><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs. <span data-sheets-root="1">3999</span>/- incl. of all taxes.</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jacket</s:tag>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>Shades Of Winter</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983616823660</id>
+      <title>XS</title>
+      <s:price currency="INR">3299.00</s:price>
+      <s:sku>8904488559086</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983616823660</id>
+      <title>S</title>
+      <s:price currency="INR">3299.00</s:price>
+      <s:sku>8904488559093</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983616823660</id>
+      <title>M</title>
+      <s:price currency="INR">3299.00</s:price>
+      <s:sku>8904488559109</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983616823660</id>
+      <title>L</title>
+      <s:price currency="INR">3299.00</s:price>
+      <s:sku>8904488559116</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983616823660</id>
+      <title>XL</title>
+      <s:price currency="INR">3299.00</s:price>
+      <s:sku>8904488559123</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983616823660</id>
+      <title>XXL</title>
+      <s:price currency="INR">3299.00</s:price>
+      <s:sku>8904488559130</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14983613743468</id>
+    <published>2025-12-24T19:08:45+05:30</published>
+    <updated>2025-12-24T19:08:45+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/graphite-pinstripe-full-sleeve-shirt"/>
+    <title>Graphite Pinstripe Full Sleeve Shirt</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/GraphitePinstripeFullSleeveShirt6.jpg?v=1766570335"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1499.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>PRODUCT DETAILS<br><br><strong>Composition:</strong> 100% cotton<br><strong>GSM:</strong> <span data-sheets-root="1">150</span><br><strong>Color:</strong> <span data-sheets-root="1">Grey</span><br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble dry low.<br>Warm Iron if needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br>Estimated order processing time: 48hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 5’11″) is wearing size L</span><br><span>Chest - 30 inches</span><br><span>Waist - 40 inches</span><br><strong>Sleeve length: </strong>Full Sleeve<br><strong><br></strong><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.1799/- incl. of all taxes.</li>
+</ul>
+<p><span data-sheets-root="1">Upgrade your everyday wardrobe with the Graphite Pinstripe Full Sleeve Shirt, designed for men who value clean design with everyday comfort. Crafted from 100% cotton, this shirt offers a soft, breathable feel that stays comfortable through long hours of wear. The 150 GSM fabric provides a balanced structure that feels lightweight yet polished, making it suitable for all seasons. Subtle pinstripe detailing adds depth and refinement to the classic grey base, creating a sharp, modern look without being overpowering. The full sleeves enhance versatility, allowing easy styling for workdays, casual meetings, or evening outings. Designed with a comfortable, well-proportioned fit, it pairs effortlessly with jeans, chinos, or tailored trousers. Timeless and practical, the Graphite Pinstripe Full Sleeve Shirt is a reliable staple for men who prefer understated sophistication with effortless everyday wearability.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>Shades Of Winter</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983613743468</id>
+      <title>XS</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488564516</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983613743468</id>
+      <title>S</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488564523</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983613743468</id>
+      <title>M</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488564530</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983613743468</id>
+      <title>L</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488564547</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983613743468</id>
+      <title>XL</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488564554</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983613743468</id>
+      <title>XXL</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488564561</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14983597031788</id>
+    <published>2025-12-24T19:06:39+05:30</published>
+    <updated>2025-12-24T19:06:39+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/mickey-home-run-full-sleeves-polo"/>
+    <title>Mickey Home Run Full Sleeves Polo</title>
+    <s:type></s:type>
+    <s:vendor>BonkersCorner store</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/MickeyHomeRunFullSleevesPolo2.jpg?v=1766571829"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>BonkersCorner store<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1499.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>PRODUCT DETAILS<br><br><strong>Composition:</strong> <span data-sheets-root="1">100% cotton</span><br><strong>GSM:</strong> <span data-sheets-root="1">250</span><br><strong>Color: </strong><span data-sheets-root="1">Maroon</span><br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble dry low.<br>Warm Iron if needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br>Estimated order processing time: 48hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 5’11″) is wearing size L</span><br><span>Chest – 40 inches</span><br><span>Waist – 30 inches</span><br><strong>Sleeve length:</strong> Full Sleeves<br><strong>Neckline:</strong> Polo<br><strong>Fit:</strong> Slim fit<br><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size char</li>
+<li>MRP: Rs.<span data-sheets-root="1">1799</span>/- incl. of all taxes.</li>
+</ul>
+<p><span data-sheets-root="1">Step up your casual wardrobe with the Mickey Home Run Full Sleeves Polo, designed for men who enjoy classic style with a playful edge. Crafted from 100% cotton, this polo offers a soft, breathable feel that keeps you comfortable throughout the day. The 250 GSM fabric adds a premium weight, ensuring durability, structure, and a polished look without compromising comfort. Finished in a rich maroon shade, it delivers a bold yet versatile appeal that works well for casual outings, travel days, or relaxed evenings. The full sleeves add a refined touch, making it suitable for cooler weather and smart-casual styling. Featuring a comfortable fit and timeless polo silhouette, this piece pairs effortlessly with jeans, chinos, or trousers. The Mickey Home Run Polo blends comfort, character, and everyday versatility into one standout essential.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>Polo</s:tag>
+    <s:tag>Shades Of Winter</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983597031788</id>
+      <title>XS</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488551707</s:sku>
+      <s:grams>350</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983597031788</id>
+      <title>S</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488551714</s:sku>
+      <s:grams>350</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983597031788</id>
+      <title>M</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488551721</s:sku>
+      <s:grams>350</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983597031788</id>
+      <title>L</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488551738</s:sku>
+      <s:grams>350</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983597031788</id>
+      <title>XL</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488551745</s:sku>
+      <s:grams>350</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983597031788</id>
+      <title>XXL</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku>8904488551752</s:sku>
+      <s:grams>350</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14983590379884</id>
+    <published>2025-12-24T19:05:28+05:30</published>
+    <updated>2025-12-24T19:05:28+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/the-classic-rugged-jacket"/>
+    <title>The Classic Rugged Jacket</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/TheClassicRuggedJacket6.jpg?v=1766580421"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            3499.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>PRODUCT DETAILS<br><br><strong>Composition:</strong> <span data-sheets-root="1">100% polyester</span><br><strong>GSM: </strong><span data-sheets-root="1">120</span><br><strong>Color:</strong> <span data-sheets-root="1">Brown</span><br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble Dry Low.<br>Warm Iron if Needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br><strong>Estimated order processing time:</strong> 48hours.<br><br>PRODUCT DESCRIPTION</p>
+<p><strong>Size and Fit:</strong><br><span>The model (Height 5’11″) is wearing size L</span><br><span>Chest - 30 inches</span><br><span>Waist - 40 inches</span><br><strong>Sleeve length:</strong> Full sleeves<br><br><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs. <span data-sheets-root="1">3999</span>/- incl. of all taxes.</li>
+</ul>
+<p><span data-sheets-root="1">Designed for everyday wear, The Classic Rugged Jacket delivers comfort, durability, and timeless rugged style. Crafted from 100% polyester, it feels lightweight while offering reliable strength and easy maintenance for daily use. The 120 GSM fabric provides breathable coverage, making it ideal for transitional weather and effortless layering without added bulk. Its rich brown tone adds an outdoors-inspired, masculine appeal that pairs seamlessly with jeans, cargos, or casual trousers. The relaxed yet structured fit ensures comfortable movement while maintaining a clean, defined silhouette throughout the day. Perfect for casual outings, travel, or everyday city wear, this jacket balances function with understated style. Practical, versatile, and season-ready, The Classic Rugged Jacket is a dependable outerwear essential for men who prefer minimal design with rugged character and all-day comfort built into every detail.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jacket</s:tag>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>Shades Of Winter</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983590379884</id>
+      <title>XS</title>
+      <s:price currency="INR">3499.00</s:price>
+      <s:sku>8904488553923</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983590379884</id>
+      <title>S</title>
+      <s:price currency="INR">3499.00</s:price>
+      <s:sku>8904488553930</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983590379884</id>
+      <title>M</title>
+      <s:price currency="INR">3499.00</s:price>
+      <s:sku>8904488553947</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983590379884</id>
+      <title>L</title>
+      <s:price currency="INR">3499.00</s:price>
+      <s:sku>8904488553954</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983590379884</id>
+      <title>XL</title>
+      <s:price currency="INR">3499.00</s:price>
+      <s:sku>8904488553961</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983590379884</id>
+      <title>XXL</title>
+      <s:price currency="INR">3499.00</s:price>
+      <s:sku>8904488553978</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14983288291692</id>
+    <published>2025-12-24T19:04:03+05:30</published>
+    <updated>2025-12-24T19:04:03+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/stairway-to-please-oversized-t-shirt"/>
+    <title>Stairway to Please Oversized T-shirt</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/StairwaytoPleaseOversizedT-shirt6.jpg?v=1766567964"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            999.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Notice: This product is on pre-order and will be shipped after 28th Dec 2025</strong></p>
+<p>PRODUCT DETAILS<br><br><strong>Composition:</strong> <span data-sheets-root="1">100% Cotton</span><br><strong>GSM:</strong> <span data-sheets-root="1">240</span><br><strong>Color: </strong><span data-sheets-root="1">Off White</span><br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble dry low.<br>Warm Iron if needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br>Estimated order processing time: 48hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 6’1″) is wearing size L</span><br><span>Chest - 38 inches</span><br><span>Waist - 30 inches</span><br><b data-stringify-type="bold">Sleeve length:</b><span> Short sleeve</span><br><b data-stringify-type="bold">Neckline:</b><span> Round neck</span><br><b data-stringify-type="bold">Fit:</b><span> Oversized drop shoulder tee</span><br><strong><br></strong><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.<span data-sheets-root="1">1199</span>/- incl. of all taxes.</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>80s Mix Tape</s:tag>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>Oversized T-shirt</s:tag>
+    <s:tag>preorder</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983288291692</id>
+      <title>XS</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577424</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983288291692</id>
+      <title>S</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577431</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983288291692</id>
+      <title>M</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577448</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983288291692</id>
+      <title>L</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577455</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983288291692</id>
+      <title>XL</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577462</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983288291692</id>
+      <title>XXL</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577479</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14983286489452</id>
+    <published>2025-12-24T19:04:01+05:30</published>
+    <updated>2025-12-24T19:04:01+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/yesterday-today-oversized-t-shirt"/>
+    <title>Yesterday &amp; Today Oversized T-shirt</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/Yesterday_TodayOversizedT-shirt8.jpg?v=1766571127"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            999.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Notice: This product is on pre-order and will be shipped after 28th Dec 2025</strong></p>
+<p>PRODUCT DETAILS<br><br><strong>Composition:</strong> <span data-sheets-root="1">100% Cotton</span><br><strong>GSM:</strong> <span data-sheets-root="1">240</span><br><strong>Color: </strong><span data-sheets-root="1">White</span><br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble dry low.<br>Warm Iron if needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br>Estimated order processing time: 48hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 6’1″) is wearing size L</span><br><span>Chest - 38 inches</span><br><span>Waist - 30 inches</span><br><b data-stringify-type="bold">Sleeve length:</b><span> Short sleeve</span><br><b data-stringify-type="bold">Neckline:</b><span> Round neck</span><br><b data-stringify-type="bold">Fit:</b><span> Oversized drop shoulder tee</span><br><strong><br></strong><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.<span data-sheets-root="1">1199</span>/- incl. of all taxes.</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>80s Mix Tape</s:tag>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>Oversized T-shirt</s:tag>
+    <s:tag>preorder</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983286489452</id>
+      <title>XS</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577660</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983286489452</id>
+      <title>S</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577677</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983286489452</id>
+      <title>M</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577684</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983286489452</id>
+      <title>L</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577691</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983286489452</id>
+      <title>XL</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577707</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983286489452</id>
+      <title>XXL</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577714</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14983229964652</id>
+    <published>2025-12-24T19:03:57+05:30</published>
+    <updated>2025-12-24T19:03:57+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/madonna-moodboard-oversized-t-shirt"/>
+    <title>Madonna Moodboard Oversized T-shirt</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/MadonnaMoodboardOversizedT-shirt1_fb12aab4-3f09-4903-899d-83406643057a.jpg?v=1766574087"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            999.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Notice: This product is on pre-order and will be shipped after 28th Dec 2025</strong></p>
+<p>PRODUCT DETAILS<br><br><strong>Composition:</strong> <span data-sheets-root="1">100% Cotton</span><br><strong>GSM:</strong> <span data-sheets-root="1">240</span><br><strong>Color: </strong><span data-sheets-root="1">Black</span><br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble dry low.<br>Warm Iron if needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br>Estimated order processing time: 48hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 6’1″) is wearing size L</span><br><span>Chest - 38 inches</span><br><span>Waist - 30 inches</span><br><b data-stringify-type="bold">Sleeve length:</b><span> Short sleeve</span><br><b data-stringify-type="bold">Neckline:</b><span> Round neck</span><br><b data-stringify-type="bold">Fit:</b><span> Oversized drop shoulder tee</span><br><strong><br></strong><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.<span data-sheets-root="1">1199</span>/- incl. of all taxes.</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>80s Mix Tape</s:tag>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>Oversized T-shirt</s:tag>
+    <s:tag>preorder</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983229964652</id>
+      <title>XS</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577486</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983229964652</id>
+      <title>S</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577493</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983229964652</id>
+      <title>M</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577509</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983229964652</id>
+      <title>L</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577516</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983229964652</id>
+      <title>XL</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577523</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983229964652</id>
+      <title>XXL</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577530</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14983228490092</id>
+    <published>2025-12-24T19:03:51+05:30</published>
+    <updated>2025-12-24T19:03:51+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/live-after-death-oversized-t-shirt"/>
+    <title>Live After Death Oversized T-shirt</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/LiveAfterDeathOversizedT-shirt1.jpg?v=1766574834"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            999.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Notice: This product is on pre-order and will be shipped after 28th Dec 2025</strong></p>
+<p>PRODUCT DETAILS<br><br><strong>Composition:</strong> <span data-sheets-root="1">100% Cotton</span><br><strong>GSM:</strong> <span data-sheets-root="1">240</span><br><strong>Color: </strong><span data-sheets-root="1">Blue</span><br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble dry low.<br>Warm Iron if needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br>Estimated order processing time: 48hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 6’1″) is wearing size L</span><br><span>Chest - 38 inches</span><br><span>Waist - 30 inches</span><br><b data-stringify-type="bold">Sleeve length:</b><span> Short sleeve</span><br><b data-stringify-type="bold">Neckline:</b><span> Round neck</span><br><b data-stringify-type="bold">Fit:</b><span> Oversized drop shoulder tee</span><br><strong><br></strong><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.<span data-sheets-root="1">1199</span>/- incl. of all taxes.</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>80s Mix Tape</s:tag>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>Oversized T-shirt</s:tag>
+    <s:tag>preorder</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983228490092</id>
+      <title>XS</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577301</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983228490092</id>
+      <title>S</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577318</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983228490092</id>
+      <title>M</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577325</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983228490092</id>
+      <title>L</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577332</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983228490092</id>
+      <title>XL</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577349</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983228490092</id>
+      <title>XXL</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577356</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14983227965804</id>
+    <published>2025-12-24T19:03:48+05:30</published>
+    <updated>2025-12-24T19:03:48+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/iron-maiden-oversized-t-shirt"/>
+    <title>Iron Maiden Oversized T-shirt</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/IronMaidenOversizedT-shirt7.jpg?v=1766569430"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            999.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Notice: This product is on pre-order and will be shipped after 28th Dec 2025</strong></p>
+<p>PRODUCT DETAILS<br><br><strong>Composition:</strong> <span data-sheets-root="1">100% Cotton</span><br><strong>GSM:</strong> <span data-sheets-root="1">240</span><br><strong>Color: </strong>Red<br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble dry low.<br>Warm Iron if needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br>Estimated order processing time: 48hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 6’1″) is wearing size L</span><br><span>Chest - 38 inches</span><br><span>Waist - 30 inches</span><br><b data-stringify-type="bold">Sleeve length:</b><span> Short sleeve</span><br><b data-stringify-type="bold">Neckline:</b><span> Round neck</span><br><b data-stringify-type="bold">Fit:</b><span> Oversized drop shoulder tee</span><br><strong><br></strong><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.<span data-sheets-root="1">1199</span>/- incl. of all taxes.</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>80s Mix Tape</s:tag>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>Oversized T-shirt</s:tag>
+    <s:tag>preorder</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983227965804</id>
+      <title>XS</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577608</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983227965804</id>
+      <title>S</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577615</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983227965804</id>
+      <title>M</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577622</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983227965804</id>
+      <title>L</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577639</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983227965804</id>
+      <title>XL</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577646</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983227965804</id>
+      <title>XXL</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577653</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14983225311596</id>
+    <published>2025-12-24T19:03:46+05:30</published>
+    <updated>2025-12-24T19:03:46+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/hard-day-s-night-oversized-t-shirt"/>
+    <title>Hard Day’s Night Oversized T-shirt</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/HardDay_sNightOversizedT-shirt1.jpg?v=1766573427"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            999.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Notice: This product is on pre-order and will be shipped after 28th Dec 2025</strong></p>
+<p>PRODUCT DETAILS<br><br><strong>Composition:</strong> <span data-sheets-root="1">100% Cotton</span><br><strong>GSM:</strong> <span data-sheets-root="1">240</span><br><strong>Color: </strong><span data-sheets-root="1">Off White</span><br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble dry low.<br>Warm Iron if needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br>Estimated order processing time: 48hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 6’1″) is wearing size L</span><br><span>Chest - 38 inches</span><br><span>Waist - 30 inches</span><br><b data-stringify-type="bold">Sleeve length:</b><span> Short sleeve</span><br><b data-stringify-type="bold">Neckline:</b><span> Round neck</span><br><b data-stringify-type="bold">Fit:</b><span> Oversized drop shoulder tee</span><br><strong><br></strong><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.<span data-sheets-root="1">1199</span>/- incl. of all taxes.</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>80s Mix Tape</s:tag>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>Oversized T-shirt</s:tag>
+    <s:tag>preorder</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983225311596</id>
+      <title>XS</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577547</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983225311596</id>
+      <title>S</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577554</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983225311596</id>
+      <title>M</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577561</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983225311596</id>
+      <title>L</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577578</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983225311596</id>
+      <title>XL</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577585</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983225311596</id>
+      <title>XXL</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577592</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.bonkerscorner.com/products/14983136280940</id>
+    <published>2025-12-24T19:03:44+05:30</published>
+    <updated>2025-12-24T19:03:44+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://www.bonkerscorner.com/products/hallowed-be-thy-name-oversized-t-shirt"/>
+    <title>Hallowed Be Thy Name Oversized T-shirt</title>
+    <s:type></s:type>
+    <s:vendor>Bonkers Corner</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0653/0541/1684/files/HallowedBeThyNameOversizedT-shirt6.jpg?v=1766569227"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Bonkers Corner<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            999.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Notice: This product is on pre-order and will be shipped after 28th Dec 2025</strong></p>
+<p>PRODUCT DETAILS<br><br><strong>Composition:</strong> <span data-sheets-root="1">100% Cotton</span><br><strong>GSM:</strong> <span data-sheets-root="1">240</span><br><strong>Color: </strong><span data-sheets-root="1">Black</span><br><strong>Country of production:</strong> India<br><strong>Wash care:</strong> Machine wash cold with similar colors.<br>Only non-chlorine.<br>Tumble dry low.<br>Warm Iron if needed.<br><strong>Sizing:</strong> Garment measurement in inches.<br>Estimated order processing time: 48hours.<br><br>PRODUCT DESCRIPTION<br><br><strong>Size and Fit:</strong><br><span>The model (Height 6’1″) is wearing size L</span><br><span>Chest - 38 inches</span><br><span>Waist - 30 inches</span><br><b data-stringify-type="bold">Sleeve length:</b><span> Short sleeve</span><br><b data-stringify-type="bold">Neckline:</b><span> Round neck</span><br><b data-stringify-type="bold">Fit:</b><span> Oversized drop shoulder tee</span><br><strong><br></strong><strong>Please Note:</strong><br></p>
+<ul>
+<li>Colors may slightly vary depending on your screen brightness.</li>
+<li>Actual product specifications/GSM may vary +/-5%</li>
+<li>All the products have different sizes and size chart</li>
+<li>MRP: Rs.<span data-sheets-root="1">1199</span>/- incl. of all taxes.</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>80s Mix Tape</s:tag>
+    <s:tag>Men</s:tag>
+    <s:tag>New In</s:tag>
+    <s:tag>Oversized T-shirt</s:tag>
+    <s:tag>preorder</s:tag>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983136280940</id>
+      <title>XS</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577783</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983136280940</id>
+      <title>S</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577790</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983136280940</id>
+      <title>M</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577806</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983136280940</id>
+      <title>L</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577813</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983136280940</id>
+      <title>XL</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577820</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.bonkerscorner.com/products/14983136280940</id>
+      <title>XXL</title>
+      <s:price currency="INR">999.00</s:price>
+      <s:sku>8904488577837</s:sku>
+      <s:grams>300</s:grams>
+    </s:variant>
+  </entry>
+</feed>
